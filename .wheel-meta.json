@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1080,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-117",
+  "project": "seo-services-toowoomba-planning-guide-3b78a854d3005791bee1056a6",
+  "parent_t1_ref": "toowoombaseo-159",
+  "node_role": "feeder",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba planning guide",
+  "intended_url": "https://sitesau.github.io/toowoombaseo-117/",
+  "tier": "T2",
+  "writeback_nonce": "08c1b4887a60a74b",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-toowoomba-faq-6277a6c3594f079798c34c2a79560b8aa909/",
+      "anchor": "a guide to seo services toowoomba faq",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
